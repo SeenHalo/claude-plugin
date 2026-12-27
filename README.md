@@ -37,6 +37,8 @@ Claude also picks these skills up by itself when your question fits.
 
 ## What it can and can't do
 
+- It connects only to SeenHalo's MCP server at `https://app.seenhalo.com/api/v1/mcp`. The
+  skills send nothing anywhere else, and no code from your repository is sent to SeenHalo.
 - It reads your SeenHalo data. With the "Start new scans" permission it can also start a scan.
 - It never changes your live website by itself. Code changes happen in your repository, and you
   review them before you commit.
