@@ -1,9 +1,10 @@
 {
   "name": "seenhalo",
+  "displayName": "SeenHalo",
   "description": "Check your website's Visibility Score, see which AI assistants (ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews) mention you, list SEO, AEO and GEO issues, and fix them in your own code. Remote MCP server with browser sign-in; nothing to install locally.",
   "version": "1.0.0",
   "author": {
-    "name": "SeenHalo",
+    "name": "Snap Technologies",
     "email": "hello@seenhalo.com",
     "url": "https://seenhalo.com"
   },
@@ -12,5 +13,6 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://seenhalo.com/privacy",
+  "documentationUrl": "https://seenhalo.com/help/ai-assistants",
   "keywords": ["seo", "aeo", "geo", "ai-visibility", "llms-txt", "schema", "mcp"]
 }
