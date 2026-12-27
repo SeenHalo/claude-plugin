@@ -1,0 +1,28 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "seenhalo",
+  "description": "SeenHalo for Claude Code: SEO, AEO and GEO checks and AI visibility tracking for your website.",
+  "owner": {
+    "name": "SeenHalo",
+    "email": "hello@seenhalo.com",
+    "url": "https://seenhalo.com"
+  },
+  "plugins": [
+    {
+      "name": "seenhalo",
+      "source": "./",
+      "description": "Visibility Score, AI mentions and SEO, AEO and GEO issues from SeenHalo, with skills to fix them in your code.",
+      "version": "1.0.0",
+      "author": {
+        "name": "SeenHalo",
+        "email": "hello@seenhalo.com",
+        "url": "https://seenhalo.com"
+      },
+      "homepage": "https://seenhalo.com",
+      "repository": "https://github.com/SeenHalo/claude-plugin",
+      "license": "MIT",
+      "keywords": ["seo", "aeo", "geo", "ai-visibility", "mcp"],
+      "category": "marketing"
+    }
+  ]
+}

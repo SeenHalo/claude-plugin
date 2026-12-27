@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seenhalo": {
+      "type": "http",
+      "url": "https://app.seenhalo.com/api/v1/mcp"
+    }
+  }
+}
